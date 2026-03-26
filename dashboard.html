@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Financial Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="page">
+    <aside class="sidebar">
+      <div>
+        <div class="sidebar-top">
+          <a href="./" class="logo-link">
+            <img src="./logo-white.png" alt="Finance App Logo" class="logo-image">
+            <span class="logo-text">Finance App</span>
+          </a>
+          <div class="back-button">&#8249;</div>
+        </div>
+
+        <div class="menu-group">
+          <p class="menu-title">MAIN</p>
+          <a href="#" class="menu-item active"><span class="menu-icon">&#8962;</span>Dashboard</a>
+          <a href="#" class="menu-item"><span class="menu-icon">&#9638;</span>Balance</a>
+          <a href="#" class="menu-item"><span class="menu-icon">&#9649;</span>Cards</a>
+          <a href="#" class="menu-item"><span class="menu-icon">&#8644;</span>Transactions</a>
+          <a href="#" class="menu-item"><span class="menu-icon">&#9711;</span>Recipients</a>
+        </div>
+
+        <div class="menu-group second-group">
+          <p class="menu-title">OTHER</p>
+          <a href="#" class="menu-item"><span class="menu-icon">&#9671;</span>Integrations</a>
+          <a href="#" class="menu-item"><span class="menu-icon">&#9881;</span>Settings</a>
+          <a href="#" class="menu-item"><span class="menu-icon">?</span>Get Help</a>
+        </div>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="support-box">
+          <div class="support-header">
+            <span class="support-title"><span class="menu-icon">&#9110;</span> Need Support?</span>
+            <span class="support-close">&#10005;</span>
+          </div>
+          <p class="support-text">contact with one of our experts to get supports</p>
+          <button class="contact-button">Contact Us</button>
+        </div>
+
+        <div class="profile-box">
+          <div class="avatar">A</div>
+          <div class="profile-text">
+            <div class="profile-name">Alexajohn</div>
+            <div class="profile-email">John@mail.com</div>
+          </div>
+          <div class="profile-arrow">&#8250;</div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="top-row">
+        <div>
+          <h1>Your Financial Dashboard</h1>
+          <p class="welcome-text">Welcome back, Max Verstappen!</p>
+        </div>
+
+        <div class="top-actions">
+          <div class="top-icon">&#128269;</div>
+          <div class="top-icon">&#128276;</div>
+          <button class="exchange-button">Exchange Rate</button>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div class="range-tabs">
+          <button class="range-tab">12 M</button>
+          <button class="range-tab active-tab">1 M</button>
+          <button class="range-tab">7 D</button>
+          <button class="range-tab">24 H</button>
+        </div>
+
+        <div class="date-actions">
+          <button class="date-button">&#128197; 8 Feb - 15 Feb 2024</button>
+          <button class="filter-button">&#9783; Filter</button>
+        </div>
+      </div>
+
+      <div class="cards-row">
+        <section class="card balance-card">
+          <div class="card-top">
+            <div class="card-title"><span class="small-icon">&#9638;</span> My Balance</div>
+            <div class="light-text">More Option &#9881;</div>
+          </div>
+
+          <div class="currency-line">US Dollar <span class="flag">&#127482; &#127480;</span></div>
+          <div class="big-number">$63,48,100</div>
+          <div class="growth-text"><span class="green-dot">&#10004;</span> 15.43% Than last month</div>
+
+          <div class="balance-buttons">
+            <button class="dark-button">&#8593; Send</button>
+            <button class="dark-button">&#8595; Request</button>
+          </div>
+        </section>
+
+        <section class="card cards-card">
+          <div class="card-top">
+            <div class="card-title"><span class="small-icon">&#9649;</span> My Cards</div>
+            <div class="light-text">+ More Option</div>
+          </div>
+
+          <div class="simple-tabs">
+            <button class="simple-tab active-simple-tab">Virtual</button>
+            <button class="simple-tab">Physical</button>
+          </div>
+
+          <div class="bank-card">
+            <div class="bank-top">
+              <div class="chip"></div>
+              <div class="bank-name">BankCo.</div>
+            </div>
+            <div class="balance-label">Balance &#8857;</div>
+            <div class="card-amount">$24,098.00</div>
+            <div class="visa-text">VISA</div>
+          </div>
+        </section>
+
+        <section class="card spending-card">
+          <div class="card-top spending-top">
+            <div class="card-title"><span class="small-icon">&#9716;</span> Spending Summary</div>
+            <button class="more-button">More Option &#9662;</button>
+          </div>
+
+          <div class="line-divider"></div>
+
+          <div class="spending-image-wrap">
+  <img src="./pie-chart.png" alt="Spending meter" class="spending-image">
+</div>
+
+          <div class="legend-row">
+            <div class="legend-item"><span class="legend-dot outcome-dot"></span> Outcome</div>
+            <div class="legend-item"><span class="legend-dot income-dot"></span> Income</div>
+            <div class="legend-item"><span class="legend-dot other-dot"></span> Others</div>
+          </div>
+
+          <div class="limit-box">Your weekly spending limit is <span>$2000.</span> <span class="info-circle">i</span></div>
+        </section>
+      </div>
+
+      <div class="bottom-row">
+        <section class="card chart-card">
+          <div class="card-top budget-top">
+            <div class="card-title"><span class="small-icon">&#128197;</span> Budget Overview <span class="legend-inline"><span class="legend-dot outcome-dot"></span> Outcome</span> <span class="legend-inline"><span class="legend-dot income-dot"></span> Income</span></div>
+          </div>
+
+          <div class="budget-values">
+            <div class="budget-value-block">
+              <div class="budget-label">Income<span class="budget-arrow up-arrow">&#8595;</span></div>
+              <div class="budget-number">$17,843.33</div>
+            </div>
+            <div class="budget-value-block">
+              <div class="budget-label">Expense<span class="budget-arrow down-arrow">&#8593;</span></div>
+              <div class="budget-number">$14,256.55</div>
+            </div>
+          </div>
+
+          <div class="chart-image-wrap">
+  <img src="./barchart.png" alt="Budget chart" class="chart-image">
+</div>
+
+        </section>
+
+        <section class="card transaction-card">
+          <div class="transactions-header">
+            <div class="transactions-title"><span class="small-icon">&#8635;</span> Recent Transactions</div>
+            <div class="light-text">Last Week &#9662;</div>
+          </div>
+
+          <div class="transaction-tabs">
+            <button class="transaction-tab">Income</button>
+            <button class="transaction-tab active-transaction-tab">Outcome</button>
+            <button class="transaction-tab">Pending</button>
+          </div>
+
+          <div class="transaction-item">
+            <div class="transaction-left">
+              <div class="brand-box netflix-box">N</div>
+              <div>
+                <div class="transaction-name">Netflix Monthly</div>
+                <div class="transaction-type">Subscription</div>
+              </div>
+            </div>
+            <div class="transaction-right">
+              <div class="transaction-amount">$3,839.91</div>
+              <div class="transaction-date">06/27</div>
+            </div>
+            <div class="transaction-arrow">&#8250;</div>
+          </div>
+
+          <div class="transaction-item">
+            <div class="transaction-left">
+              <div class="brand-box youtube-box">&#9654;</div>
+              <div>
+                <div class="transaction-name">Youtube Premium</div>
+                <div class="transaction-type">Subscription</div>
+              </div>
+            </div>
+            <div class="transaction-right">
+              <div class="transaction-amount">$8,246.63</div>
+              <div class="transaction-date">06/27</div>
+            </div>
+            <div class="transaction-arrow">&#8250;</div>
+          </div>
+
+          <div class="transaction-item no-border">
+            <div class="transaction-left">
+              <div class="brand-box spotify-box">&#9835;</div>
+              <div>
+                <div class="transaction-name">Spotify Premium</div>
+                <div class="transaction-type">Subscription</div>
+              </div>
+            </div>
+            <div class="transaction-right">
+              <div class="transaction-amount">$1,200.00</div>
+              <div class="transaction-date">06/26</div>
+            </div>
+            <div class="transaction-arrow">&#8250;</div>
+          </div>
+
+          <button class="see-all-button">See All &#8594;</button>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
